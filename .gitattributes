@@ -15,8 +15,11 @@
 CHANGELOG.md filter=lfs diff=lfs merge=lfs -text
 *.exe filter=lfs diff=lfs merge=lfs -text
 *.yyz filter=lfs diff=lfs merge=lfs -text
+script/runtime-sync.js filter=lfs diff=lfs merge=lfs -text
 
 *.yy linguist-detectable=false
 *.yyp linguist-detectable=false
 *.vsh linguist-detectable=false
 *.fsh linguist-detectable=false
+
+
