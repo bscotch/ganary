@@ -33,6 +33,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: runtime_test_cron
+          lfs: true
       - uses: actions/setup-node@v4
         with:
           registry-url: 'https://registry.npmjs.org'
