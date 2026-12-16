@@ -21,7 +21,11 @@
   "exportToGame":true,
   "extensionVersion":"0.0.1",
   "files":[
-    {"$GMExtensionFile":"v1","%Name":"_olympus_extension.ext","ConfigValues":{"dev":{"copyToTargets":"12",},},"constants":[],"copyToTargets":12,"filename":"_olympus_extension.ext","final":"","functions":[
+    {"$GMExtensionFile":"v1","%Name":"_olympus_extension.ext","ConfigValues":{
+        "dev":{
+          "copyToTargets":"12",
+        },
+      },"constants":[],"copyToTargets":12,"filename":"_olympus_extension.ext","final":"","functions":[
         {"$GMExtensionFunction":"","%Name":"_olympus_android_init","argCount":0,"args":[],"documentation":"","externalName":"_olympus_android_init","help":"","hidden":false,"kind":4,"name":"_olympus_android_init","resourceType":"GMExtensionFunction","resourceVersion":"2.0","returnType":1,},
         {"$GMExtensionFunction":"","%Name":"_olympus_android_game_end","argCount":0,"args":[],"documentation":"","externalName":"_olympus_android_game_end","help":"","hidden":false,"kind":4,"name":"_olympus_android_game_end","resourceType":"GMExtensionFunction","resourceVersion":"2.0","returnType":1,},
         {"$GMExtensionFunction":"","%Name":"_olympus_ios_finish_loop","argCount":0,"args":[],"documentation":"","externalName":"_olympus_ios_finish_loop","help":"","hidden":false,"kind":4,"name":"_olympus_ios_finish_loop","resourceType":"GMExtensionFunction","resourceVersion":"2.0","returnType":1,},
@@ -43,7 +47,7 @@
   "installdir":"",
   "iosCocoaPodDependencies":"",
   "iosCocoaPods":"",
-  "ioscodeinjection":"<YYIosPlist>\r\n  <key>UIFileSharingEnabled</key>\r\n  <true/>\r\n  <key>CFBundleURLTypes</key>\r\n    <array>\r\n        <dict>\r\n            <key>CFBundleURLName</key>\r\n            <string></string>\r\n            <key>CFBundleTypeRole</key>\r\n            <string>Editor</string>\r\n            <key>CFBundleURLSchemes</key>\r\n            <array>\r\n                <string>firebase-game-loop</string>\r\n                <string>$(PRODUCT_BUNDLE_IDENTIFIER).echo</string>\r\n            </array>\r\n        </dict>\r\n    </array>\r\n</YYIosPlist>\r\n\r\n<YYIosRunnerSceneDelegateClass>OlympusSceneDelegate</YYIosRunnerSceneDelegateClass>",
+  "ioscodeinjection":"<YYIosPlist>\r\n  <key>UIFileSharingEnabled</key>\r\n  <true/>\r\n  <key>CFBundleURLTypes</key>\r\n    <array>\r\n        <dict>\r\n            <key>CFBundleURLName</key>\r\n            <string></string>\r\n            <key>CFBundleTypeRole</key>\r\n            <string>Editor</string>\r\n            <key>CFBundleURLSchemes</key>\r\n            <array>\r\n                <string>firebase-game-loop</string>\r\n                <string>$(PRODUCT_BUNDLE_IDENTIFIER).echo</string>\r\n                <string>ganary</string>\n            </array>\r\n        </dict>\r\n    </array>\r\n</YYIosPlist>\r\n\r\n<YYIosRunnerSceneDelegateClass>OlympusSceneDelegate</YYIosRunnerSceneDelegateClass>",
   "iosdelegatename":"",
   "iosplistinject":"\r\n  <key>UIFileSharingEnabled</key>\r\n  <true></true>\r\n  <key>CFBundleURLTypes</key>\r\n    <array>\r\n        <dict>\r\n            <key>CFBundleURLName</key>\r\n            <string></string>\r\n            <key>CFBundleTypeRole</key>\r\n            <string>Editor</string>\r\n            <key>CFBundleURLSchemes</key>\r\n            <array>\r\n                <string>firebase-game-loop</string>\r\n                <string>$(PRODUCT_BUNDLE_IDENTIFIER).echo</string>\r\n            </array>\r\n        </dict>\r\n    </array>\r\n",
   "iosProps":true,
