@@ -53,7 +53,7 @@ static NSString *intent = @"uninitialized";
         
         // Check if the directory exists, if not, create it
         if (![[NSFileManager defaultManager] fileExistsAtPath:logDirectory]) {
-            NSError *error;
+            NSError *error = nil;
             [[NSFileManager defaultManager] createDirectoryAtPath:logDirectory withIntermediateDirectories:YES attributes:nil error:&error];
             if (error) {
                 NSLog(@"Failed to create log directory: %@", error.localizedDescription);
