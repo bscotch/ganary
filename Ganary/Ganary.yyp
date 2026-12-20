@@ -38,14 +38,7 @@
     {"$GMIncludedFile":"","%Name":"grc.mp4","CopyToMask":-1,"filePath":"datafiles/Ganary/cutscenes","name":"grc.mp4","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"opening_Trim.mp4","CopyToMask":-1,"filePath":"datafiles/Ganary/cutscenes","name":"opening_Trim.mp4","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"grc_buffer_encode_test_file","CopyToMask":-1,"filePath":"datafiles/Ganary","name":"grc_buffer_encode_test_file","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
-    {"$GMIncludedFile":"","%Name":"grc_config_specific_file.md","ConfigValues":{
-        "dev":{
-          "CopyToMask":"0",
-        },
-        "steam":{
-          "CopyToMask":"153157610357391598",
-        },
-      },"CopyToMask":0,"filePath":"datafiles/Ganary","name":"grc_config_specific_file.md","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
+    {"$GMIncludedFile":"","%Name":"grc_config_specific_file.md","ConfigValues":{"dev":{"CopyToMask":"0",},"steam":{"CopyToMask":"153157610357391598",},},"CopyToMask":0,"filePath":"datafiles/Ganary","name":"grc_config_specific_file.md","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"grc_file_hash_test_file","CopyToMask":-1,"filePath":"datafiles/Ganary","name":"grc_file_hash_test_file","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"grc_lowercase.json","CopyToMask":-1,"filePath":"datafiles/Ganary","name":"grc_lowercase.json","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"grc_test_gif_crash.gif","CopyToMask":-1,"filePath":"datafiles/Ganary","name":"grc_test_gif_crash.gif","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
